@@ -1,7 +1,7 @@
 [theme]
 name = 'Bibata Right XCursor'
 comment = 'Bibata is open source, compact, and material designed cursor set.'
-website = 'https://www.bibata.live'
+website = 'https://github.com/ful1e5/Bibata_Cursor'
 
 [config]
 bitmaps_dir = '' # This config will assigned with `ctgen -d <path>`

@@ -1,7 +1,7 @@
 [theme]
 name = 'Bibata Regular Windows Cursor'
 comment = 'Bibata is open source, compact, and material designed cursor set.'
-website = 'https://www.bibata.live'
+website = 'https://github.com/ful1e5/Bibata_Cursor'
 
 [config]
 bitmaps_dir = '' # This config will assigned with `ctgen -d <path>`
@@ -59,7 +59,7 @@ win_name = 'Pointer'
 
 [cursors.left_ptr_watch]
 png = 'left_ptr_watch-*.png'
-win_sizes = "64:96"
+win_sizes = ["64:96"]
 x_hotspot = 55
 y_hotspot = 17
 win_name = 'Work'
@@ -96,7 +96,7 @@ win_name = 'Vert'
 
 [cursors.wait]
 png = 'wait-*.png'
-win_sizes = "64:96"
+win_sizes = ["64:96"]
 win_name = 'Busy'
 
 [cursors.xterm]
