@@ -3,7 +3,7 @@
 
 set -euo pipefail
 
-version="v2.0.7"
+version="v2.1.0"
 
 error() (
   set -o pipefail

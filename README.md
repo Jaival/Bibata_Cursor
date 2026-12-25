@@ -1,15 +1,10 @@
-### Open For work On [Upwork](https://www.upwork.com/freelancers/~015f3c5097705a3287)
-## ⚠️ Notice: Final Major Version v2.x.x
-
-I've launched the successor to this project at https://www.github.com/ful1e5/bibata for **downloading and personalizing Bibata**, now the main source for new features. I recommend downloading from there. This repository is still maintained for [Linux packages](#packages).
-
-## 💖 Support Bibata's Future
-
-Your sponsorship is crucial for Bibata's ongoing success. A **$1** contribution helps maintain servers for **24/7 accessibility**. With your support, I can upgrade to high-performance AWS servers, improving user experience. Sponsors also enjoy exclusive premium features for a more rewarding engagement.
+### Open For Work On [Upwork](https://www.upwork.com/freelancers/~01560515c0c2cc3df1)
 
 # Bibata Cursor
 
-[![build](https://github.com/ful1e5/Bibata_Cursor/actions/workflows/build.yml/badge.svg)](https://github.com/ful1e5/Bibata_Cursor/actions/workflows/build.yml)
+> Fork of [ful1e5/Bibata_Cursor](https://github.com/ful1e5/Bibata_Cursor) (originally created by [Abdulkaiz Khatri](https://github.com/ful1e5)) with additional pastel Modern color variants, Windows animation fixes, and automated releases.
+
+[![build](https://github.com/Jaival/Bibata_Cursor/actions/workflows/build.yml/badge.svg)](https://github.com/Jaival/Bibata_Cursor/actions/workflows/build.yml)
 
 TLDR; This cursor set is a masterpiece of cursors available on the internet,
 hand-designed by [Abdulkaiz Khatri](https://twitter.com/ful1e5).
@@ -29,16 +24,6 @@ And with that, my journey in the world of open source began.
 
 -   All cursor's SVG files are found in [svg](./svg) directory or you can also find them on
     [Figma](https://www.figma.com/file/Y9RKZLXhSvaxpUzsKGJkp6/Bibata-Cursor?node-id=0%3A1).
-
--   This repository is now synchronized with the [bibata](https://github.com/ful1e5/bibata) project,
-    which has become the new mainstream for acquiring new features and updates.
-    I recommend downloading from there. However, this repository is still periodically maintained
-    to ensure its relevance and usability for [linux packages](#packages).
-
-<!-- If you're interested, you can learn more about "sponsor-spotlight" on
- https://dev.to/ful1e5/lets-give-recognition-to-those-supporting-our-work-on-github-sponsors-b00 -->
-
-![shoutout-sponsors](https://sponsor-spotlight.vercel.app/sponsor?login=ful1e5)
 
 -   **2024-06-14**: [4460d91](https://github.com/ful1e5/Bibata_Cursor/commit/4460d9118dce220d606c38308b93181861b8a85a) Partitioned cursor build configuration into multiple files according to platform:
     -   `build.toml`
@@ -183,7 +168,7 @@ And with that, my journey in the world of open source began.
 ### Easiest Way
 
 You can download the latest releases from the
-[Release Page](https://github.com/ful1e5/Bibata_Cursor/releases).
+[Release Page](https://github.com/Jaival/Bibata_Cursor/releases).
 
 ### Packages
 
@@ -273,7 +258,7 @@ Run the `uninstall.bat` script packed with the `.zip` archive
 ### Quick start
 
 1. Install [build prerequisites](#prerequisites) on your system
-2. `git clone https://github.com/ful1e5/Bibata_Cursor`
+2. `git clone https://github.com/Jaival/Bibata_Cursor`
 3. `cd Bibata_Cursor`
 4. `bun install`
 5. `bun run generate`
