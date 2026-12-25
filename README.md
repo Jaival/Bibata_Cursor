@@ -73,6 +73,12 @@ And with that, my journey in the world of open source began.
     -   **Bibata Modern Classic:** Black and rounded edge bibata cursors.
     -   **Bibata Original Ice:** White and sharp edge bibata cursors.
     -   **Bibata Modern Ice:** White and rounded edge bibata cursors.
+    -   **Bibata Modern ThaiTea:** Warm rose and rounded edge bibata cursors.
+    -   **Bibata Modern Blueberry:** Periwinkle and rounded edge bibata cursors.
+    -   **Bibata Modern Yogurt:** Sky blue and rounded edge bibata cursors.
+    -   **Bibata Modern Strawberry:** Lilac pink and rounded edge bibata cursors.
+    -   **Bibata Modern Mint:** Mint green and rounded edge bibata cursors.
+    -   **Bibata Modern Vanilla:** Pastel yellow and rounded edge bibata cursors.
 -   Right Hand
     -   **Bibata Original Amber Right:** Yellowish and sharp edge right-hand bibata cursors.
     -   **Bibata Modern Amber Right:** Yellowish and rounded edge right-hand bibata cursors.
@@ -80,6 +86,15 @@ And with that, my journey in the world of open source began.
     -   **Bibata Modern Classic Right:** Black and rounded edge right-hand bibata cursors.
     -   **Bibata Original Ice Right:** White and sharp edge right-hand bibata cursors.
     -   **Bibata Modern Ice Right:** White and rounded edge right-hand bibata cursors.
+    -   **Bibata Modern ThaiTea Right:** Warm rose and rounded edge right-hand bibata cursors.
+    -   **Bibata Modern Blueberry Right:** Periwinkle and rounded edge right-hand bibata cursors.
+    -   **Bibata Modern Yogurt Right:** Sky blue and rounded edge right-hand bibata cursors.
+    -   **Bibata Modern Strawberry Right:** Lilac pink and rounded edge right-hand bibata cursors.
+    -   **Bibata Modern Mint Right:** Mint green and rounded edge right-hand bibata cursors.
+    -   **Bibata Modern Vanilla Right:** Pastel yellow and rounded edge right-hand bibata cursors.
+
+> **Note**
+> The pastel color variants (ThaiTea, Blueberry, Yogurt, Strawberry, Mint, Vanilla) are built as **Modern** (left and right hand) only; **Original** sharp-edge builds remain available for Amber, Classic, and Ice.
 
 ## Cursor Sizes
 
@@ -126,6 +141,42 @@ And with that, my journey in the world of open source began.
 -   Base Color - `#FFFFFF` (White)
 -   Outline Color - `#000000` (Black)
 -   Watch Background Color - `#FFFFFF` (White)
+
+### Bibata ThaiTea (Modern only)
+
+-   Base Color - `#E4A0A1` (Warm Rose)
+-   Outline Color - `#240000` (Deep Espresso)
+-   Watch Background Color - `#240000` (Deep Espresso)
+
+### Bibata Blueberry (Modern only)
+
+-   Base Color - `#A6A5F9` (Periwinkle)
+-   Outline Color - `#03003A` (Midnight Blue)
+-   Watch Background Color - `#03003A` (Midnight Blue)
+
+### Bibata Yogurt (Modern only)
+
+-   Base Color - `#CAE4FA` (Sky Blue)
+-   Outline Color - `#061320` (Deep Navy)
+-   Watch Background Color - `#061320` (Deep Navy)
+
+### Bibata Strawberry (Modern only)
+
+-   Base Color - `#F3DBFA` (Lilac Pink)
+-   Outline Color - `#43294A` (Deep Plum)
+-   Watch Background Color - `#43294A` (Deep Plum)
+
+### Bibata Mint (Modern only)
+
+-   Base Color - `#D8F182` (Mint Green)
+-   Outline Color - `#232E12` (Dark Olive)
+-   Watch Background Color - `#232E12` (Dark Olive)
+
+### Bibata Vanilla (Modern only)
+
+-   Base Color - `#E3DE84` (Pastel Yellow)
+-   Outline Color - `#101101` (Deep Olive Black)
+-   Watch Background Color - `#101101` (Deep Olive Black)
 
 ## How to get it
 
