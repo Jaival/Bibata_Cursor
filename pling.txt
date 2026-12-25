@@ -16,7 +16,7 @@ Check [url=https://github.com/ful1e5/Bibata_Cursor]README.md[/url] for installat
 - 48x48 - Extra Large
 
 [b]How to Personalize Bibata[/b]
-Visit [url=https://www.bibata.live]https://www.bibata.live[/url] to personalize and download your own Bibata Cursor.
+See [url=https://github.com/ful1e5/Bibata_Cursor#build-from-source]README.md[/url] to build and personalize your own Bibata Cursor.
 
 [b]License & Terms:[/b]
 'Bibata_Cursor' is available under the terms of the 'GPL-3.0' license.

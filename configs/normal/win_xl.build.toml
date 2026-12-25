@@ -1,7 +1,7 @@
 [theme]
 name = 'Bibata Extra Large Windows Cursor'
 comment = 'Bibata is open source, compact, and material designed cursor set.'
-website = 'https://www.bibata.live'
+website = 'https://github.com/ful1e5/Bibata_Cursor'
 
 [config]
 bitmaps_dir = '' # This config will assigned with `ctgen -d <path>`
@@ -13,7 +13,7 @@ platforms =  'windows'
 win_sizes = [32, 48, 64, 96, 128]
 x_hotspot = 128
 y_hotspot = 128
-win_delay = 1
+win_delay = 0.5
 
 [cursors.bd_double_arrow]
 png = 'bd_double_arrow.png'

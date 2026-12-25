@@ -1,7 +1,9 @@
 #!/bin/bash
 # A script for preparing binaries of Bibata Cursors, created by Abdulkaiz Khatri.
 
-version="v2.0.6"
+set -euo pipefail
+
+version="v2.0.7"
 
 error() (
   set -o pipefail
@@ -18,12 +20,28 @@ get_config_path() {
     cfg_path="${cfg_path}/normal"
   fi
 
-  echo $cfg_path
+  echo "$cfg_path"
 }
 
 with_version() {
   local comment="${1}"
   echo "$comment ($version)."
+}
+
+verify_x11() {
+  local name="${1}"
+  if [[ ! -f "themes/${name}/index.theme" ]] || [[ ! -d "themes/${name}/cursors" ]] || [[ -z "$(ls -A "themes/${name}/cursors")" ]]; then
+    echo "Error: X11 cursor build failed for '${name}'." >&2
+    exit 1
+  fi
+}
+
+verify_win() {
+  local name="${1}"
+  if [[ ! -f "themes/${name}-Windows/install.inf" ]]; then
+    echo "Error: Windows cursor build failed for '${name}'." >&2
+    exit 1
+  fi
 }
 
 if ! type -p ctgen >/dev/null; then
@@ -53,9 +71,8 @@ for key in "${!names[@]}"; do
   comment="${names[$key]}"
   cfg_path=$(get_config_path "$key")
 
-  ctgen "$cfg_path/x.build.toml" -p x11 -d "bitmaps/$key" -n "$key" -c "$comment XCursors" &
-  PID=$!
-  wait $PID
+  ctgen "$cfg_path/x.build.toml" -p x11 -d "bitmaps/$key" -n "$key" -c "$comment XCursors"
+  verify_x11 "$key"
 done
 
 # Building Bibata Windows binaries
@@ -63,34 +80,40 @@ for key in "${!names[@]}"; do
   comment="${names[$key]}"
   cfg_path=$(get_config_path "$key")
 
+  pids=()
   ctgen "$cfg_path/win_rg.build.toml" -d "bitmaps/$key" -n "$key-Regular" -c "$comment Windows Cursors" &
+  pids+=($!)
   ctgen "$cfg_path/win_lg.build.toml" -d "bitmaps/$key" -n "$key-Large" -c "$comment Windows Cursors" &
+  pids+=($!)
   ctgen "$cfg_path/win_xl.build.toml" -d "bitmaps/$key" -n "$key-Extra-Large" -c "$comment Windows Cursors" &
-  PID=$!
-  wait $PID
+  pids+=($!)
+
+  rc=0
+  for pid in "${pids[@]}"; do
+    wait "$pid" || rc=$?
+  done
+  (( rc == 0 )) || exit "$rc"
+
+  verify_win "$key-Regular"
+  verify_win "$key-Large"
+  verify_win "$key-Extra-Large"
 done
 
 # Compressing Binaries
 mkdir -p bin
-cd themes || exit
+cd themes
 
 for key in "${!names[@]}"; do
-  tar -cJvf "../bin/${key}.tar.xz" "${key}" &
-  PID=$!
-  wait $PID
+  tar -cJvf "../bin/${key}.tar.xz" "${key}"
 done
 
 # Compressing Bibata.tar.xz
 cp ../LICENSE .
-tar -cJvf "../bin/Bibata.tar.xz" --exclude="*-Windows" . &
-PID=$!
-wait $PID
+tar -cJvf "../bin/Bibata.tar.xz" --exclude="*-Windows" .
 
 # Compressing Bibata-*-Windows
 for key in "${!names[@]}"; do
-  zip -rv "../bin/${key}-Windows.zip" "${key}-Small-Windows" "${key}-Regular-Windows" "${key}-Large-Windows" "${key}-Extra-Large-Windows" &
-  PID=$!
-  wait $PID
+  zip -rv "../bin/${key}-Windows.zip" "${key}-Regular-Windows" "${key}-Large-Windows" "${key}-Extra-Large-Windows"
 done
 
 cd ..
