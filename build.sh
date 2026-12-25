@@ -3,7 +3,7 @@
 
 set -euo pipefail
 
-version="v2.0.7"
+version="v2.1.0"
 
 error() (
   set -o pipefail
@@ -56,6 +56,18 @@ names["Bibata-Modern-Classic"]=$(with_version "Black and rounded edge Bibata")
 names["Bibata-Modern-Classic-Right"]=$(with_version "Black and rounded edge right-hand Bibata")
 names["Bibata-Modern-Ice"]=$(with_version "White and rounded edge Bibata")
 names["Bibata-Modern-Ice-Right"]=$(with_version "White and rounded edge right-hand Bibata")
+names["Bibata-Modern-ThaiTea"]=$(with_version "Warm rose and rounded edge Bibata")
+names["Bibata-Modern-ThaiTea-Right"]=$(with_version "Warm rose and rounded edge right-hand Bibata")
+names["Bibata-Modern-Blueberry"]=$(with_version "Periwinkle and rounded edge Bibata")
+names["Bibata-Modern-Blueberry-Right"]=$(with_version "Periwinkle and rounded edge right-hand Bibata")
+names["Bibata-Modern-Yogurt"]=$(with_version "Sky blue and rounded edge Bibata")
+names["Bibata-Modern-Yogurt-Right"]=$(with_version "Sky blue and rounded edge right-hand Bibata")
+names["Bibata-Modern-Strawberry"]=$(with_version "Lilac pink and rounded edge Bibata")
+names["Bibata-Modern-Strawberry-Right"]=$(with_version "Lilac pink and rounded edge right-hand Bibata")
+names["Bibata-Modern-Mint"]=$(with_version "Mint green and rounded edge Bibata")
+names["Bibata-Modern-Mint-Right"]=$(with_version "Mint green and rounded edge right-hand Bibata")
+names["Bibata-Modern-Vanilla"]=$(with_version "Pastel yellow and rounded edge Bibata")
+names["Bibata-Modern-Vanilla-Right"]=$(with_version "Pastel yellow and rounded edge right-hand Bibata")
 names["Bibata-Original-Amber"]=$(with_version "Yellowish and sharp edge Bibata")
 names["Bibata-Original-Amber-Right"]=$(with_version "Yellowish and sharp edge right-hand Bibata")
 names["Bibata-Original-Classic"]=$(with_version "Black and sharp edge Bibata")

@@ -1,15 +1,10 @@
-### Open For work On [Upwork](https://www.upwork.com/freelancers/~015f3c5097705a3287)
-## ⚠️ Notice: Final Major Version v2.x.x
-
-I've launched the successor to this project at https://www.github.com/ful1e5/bibata for **downloading and personalizing Bibata**, now the main source for new features. I recommend downloading from there. This repository is still maintained for [Linux packages](#packages).
-
-## 💖 Support Bibata's Future
-
-Your sponsorship is crucial for Bibata's ongoing success. A **$1** contribution helps maintain servers for **24/7 accessibility**. With your support, I can upgrade to high-performance AWS servers, improving user experience. Sponsors also enjoy exclusive premium features for a more rewarding engagement.
+### Open For Work On [Upwork](https://www.upwork.com/freelancers/~01560515c0c2cc3df1)
 
 # Bibata Cursor
 
-[![build](https://github.com/ful1e5/Bibata_Cursor/actions/workflows/build.yml/badge.svg)](https://github.com/ful1e5/Bibata_Cursor/actions/workflows/build.yml)
+> Fork of [ful1e5/Bibata_Cursor](https://github.com/ful1e5/Bibata_Cursor) (originally created by [Abdulkaiz Khatri](https://github.com/ful1e5)) with additional pastel Modern color variants, Windows animation fixes, and automated releases.
+
+[![build](https://github.com/Jaival/Bibata_Cursor/actions/workflows/build.yml/badge.svg)](https://github.com/Jaival/Bibata_Cursor/actions/workflows/build.yml)
 
 TLDR; This cursor set is a masterpiece of cursors available on the internet,
 hand-designed by [Abdulkaiz Khatri](https://twitter.com/ful1e5).
@@ -29,16 +24,6 @@ And with that, my journey in the world of open source began.
 
 -   All cursor's SVG files are found in [svg](./svg) directory or you can also find them on
     [Figma](https://www.figma.com/file/Y9RKZLXhSvaxpUzsKGJkp6/Bibata-Cursor?node-id=0%3A1).
-
--   This repository is now synchronized with the [bibata](https://github.com/ful1e5/bibata) project,
-    which has become the new mainstream for acquiring new features and updates.
-    I recommend downloading from there. However, this repository is still periodically maintained
-    to ensure its relevance and usability for [linux packages](#packages).
-
-<!-- If you're interested, you can learn more about "sponsor-spotlight" on
- https://dev.to/ful1e5/lets-give-recognition-to-those-supporting-our-work-on-github-sponsors-b00 -->
-
-![shoutout-sponsors](https://sponsor-spotlight.vercel.app/sponsor?login=ful1e5)
 
 -   **2024-06-14**: [4460d91](https://github.com/ful1e5/Bibata_Cursor/commit/4460d9118dce220d606c38308b93181861b8a85a) Partitioned cursor build configuration into multiple files according to platform:
     -   `build.toml`
@@ -73,6 +58,12 @@ And with that, my journey in the world of open source began.
     -   **Bibata Modern Classic:** Black and rounded edge bibata cursors.
     -   **Bibata Original Ice:** White and sharp edge bibata cursors.
     -   **Bibata Modern Ice:** White and rounded edge bibata cursors.
+    -   **Bibata Modern ThaiTea:** Warm rose and rounded edge bibata cursors.
+    -   **Bibata Modern Blueberry:** Periwinkle and rounded edge bibata cursors.
+    -   **Bibata Modern Yogurt:** Sky blue and rounded edge bibata cursors.
+    -   **Bibata Modern Strawberry:** Lilac pink and rounded edge bibata cursors.
+    -   **Bibata Modern Mint:** Mint green and rounded edge bibata cursors.
+    -   **Bibata Modern Vanilla:** Pastel yellow and rounded edge bibata cursors.
 -   Right Hand
     -   **Bibata Original Amber Right:** Yellowish and sharp edge right-hand bibata cursors.
     -   **Bibata Modern Amber Right:** Yellowish and rounded edge right-hand bibata cursors.
@@ -80,6 +71,15 @@ And with that, my journey in the world of open source began.
     -   **Bibata Modern Classic Right:** Black and rounded edge right-hand bibata cursors.
     -   **Bibata Original Ice Right:** White and sharp edge right-hand bibata cursors.
     -   **Bibata Modern Ice Right:** White and rounded edge right-hand bibata cursors.
+    -   **Bibata Modern ThaiTea Right:** Warm rose and rounded edge right-hand bibata cursors.
+    -   **Bibata Modern Blueberry Right:** Periwinkle and rounded edge right-hand bibata cursors.
+    -   **Bibata Modern Yogurt Right:** Sky blue and rounded edge right-hand bibata cursors.
+    -   **Bibata Modern Strawberry Right:** Lilac pink and rounded edge right-hand bibata cursors.
+    -   **Bibata Modern Mint Right:** Mint green and rounded edge right-hand bibata cursors.
+    -   **Bibata Modern Vanilla Right:** Pastel yellow and rounded edge right-hand bibata cursors.
+
+> **Note**
+> The pastel color variants (ThaiTea, Blueberry, Yogurt, Strawberry, Mint, Vanilla) are built as **Modern** (left and right hand) only; **Original** sharp-edge builds remain available for Amber, Classic, and Ice.
 
 ## Cursor Sizes
 
@@ -127,12 +127,48 @@ And with that, my journey in the world of open source began.
 -   Outline Color - `#000000` (Black)
 -   Watch Background Color - `#FFFFFF` (White)
 
+### Bibata ThaiTea (Modern only)
+
+-   Base Color - `#E4A0A1` (Warm Rose)
+-   Outline Color - `#240000` (Deep Espresso)
+-   Watch Background Color - `#240000` (Deep Espresso)
+
+### Bibata Blueberry (Modern only)
+
+-   Base Color - `#A6A5F9` (Periwinkle)
+-   Outline Color - `#03003A` (Midnight Blue)
+-   Watch Background Color - `#03003A` (Midnight Blue)
+
+### Bibata Yogurt (Modern only)
+
+-   Base Color - `#CAE4FA` (Sky Blue)
+-   Outline Color - `#061320` (Deep Navy)
+-   Watch Background Color - `#061320` (Deep Navy)
+
+### Bibata Strawberry (Modern only)
+
+-   Base Color - `#F3DBFA` (Lilac Pink)
+-   Outline Color - `#43294A` (Deep Plum)
+-   Watch Background Color - `#43294A` (Deep Plum)
+
+### Bibata Mint (Modern only)
+
+-   Base Color - `#D8F182` (Mint Green)
+-   Outline Color - `#232E12` (Dark Olive)
+-   Watch Background Color - `#232E12` (Dark Olive)
+
+### Bibata Vanilla (Modern only)
+
+-   Base Color - `#E3DE84` (Pastel Yellow)
+-   Outline Color - `#101101` (Deep Olive Black)
+-   Watch Background Color - `#101101` (Deep Olive Black)
+
 ## How to get it
 
 ### Easiest Way
 
 You can download the latest releases from the
-[Release Page](https://github.com/ful1e5/Bibata_Cursor/releases).
+[Release Page](https://github.com/Jaival/Bibata_Cursor/releases).
 
 ### Packages
 
@@ -174,7 +210,7 @@ sudo dnf install bibata-cursor-theme
 **Installation:**
 
 ```bash
-tar -xvf Bibata.tar.gz                # extract `Bibata.tar.gz`
+tar -xvf Bibata.tar.xz                # extract `Bibata.tar.xz`
 mv Bibata-* ~/.local/share/icons/     # Install to local users
 sudo mv Bibata-* /usr/share/icons/    # Install to all users
 ```
@@ -222,7 +258,7 @@ Run the `uninstall.bat` script packed with the `.zip` archive
 ### Quick start
 
 1. Install [build prerequisites](#prerequisites) on your system
-2. `git clone https://github.com/ful1e5/Bibata_Cursor`
+2. `git clone https://github.com/Jaival/Bibata_Cursor`
 3. `cd Bibata_Cursor`
 4. `bun install`
 5. `bun run generate`
