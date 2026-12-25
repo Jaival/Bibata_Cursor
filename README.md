@@ -210,7 +210,7 @@ sudo dnf install bibata-cursor-theme
 **Installation:**
 
 ```bash
-tar -xvf Bibata.tar.gz                # extract `Bibata.tar.gz`
+tar -xvf Bibata.tar.xz                # extract `Bibata.tar.xz`
 mv Bibata-* ~/.local/share/icons/     # Install to local users
 sudo mv Bibata-* /usr/share/icons/    # Install to all users
 ```
